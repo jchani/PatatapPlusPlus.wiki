@@ -8,7 +8,7 @@ To evaluate the language's accomplishments relative to the goals, I will rely on
 
 a+s = animations and sounds
 
-| Date       | Are           |
+| Date       | Deliverable           |
 | ---------- |:-------------:|
 | Nov.11     | Implement some simple a+s, familiarizing with P5.js. Look into how to generate more complex animations and "switch" sound sets |
 | Nov.18     | Try implementing some more complex a+s. Design recording aspect and persisting elements    |
