@@ -6,12 +6,13 @@ To evaluate the language's accomplishments relative to the goals, I will rely on
 ## Implementation plan
 
 
-a+s = animations and sounds
+a+s = animations and sounds. Persisting elements = background color/color scheme, switching sound sets etc.
 
 | Date       | Deliverable           |
 | ---------- |:-------------:|
-| Nov.11     | Implement some simple a+s, familiarizing with P5.js. Look into how to generate more complex animations and "switch" sound sets |
-| Nov.18     | Try implementing some more complex a+s. Design recording aspect and persisting elements    |
+| Nov.4      | Implement some simple a+s, familiarizing with P5.js. Design recording aspect and which elements to persist
+| Nov.11     | Implement more a+s, look into how to generate more complex animations and "switch" sound sets |
+| Nov.18     | Try implementing some more complex a+s. Implement recording aspect and persisting elements    |
 | Nov.25     | Further implementation of a+s and implement recording aspect: saving layer    |
 | Dec.2      | Further implementation of a+s and implement ability to delete layers  |
 ## Contingency plan
