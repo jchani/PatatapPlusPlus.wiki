@@ -2,12 +2,6 @@
 
 ## Last week's critique
 
-How, specifically, did the feedback help improve the project? Did the feedback point out or offer
-something you hadn't considered? Did it help you make a design decision? Was it 
-helpful in addressing the most pressing issues in your project? How will you
-incorporate the feedback into your work? Will you change something about the 
-design, implementation, or evaluation as a result?
-
 Last week's discussion and critique by Anna helped me cement the focus of my project: to extend Patatap rather than implementing a new version of it. Extending it may mean literally forking it and adding my own code on top, or simply rewriting parts of the system - drawing inspiration from that repo - but fully using those same animations. Either approach would allow me to have more time to focus on the language design rather than implementation/system. The first approach may hinder my ability to refactor and could take more time to understand the >3000 lines of code, but I could get working faster. The second approach would offer more in terms of refactoring, but to recreate essentially the same thing could eventually take longer and end up being harder or maybe even pointless.
 
  
