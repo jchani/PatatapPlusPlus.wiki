@@ -31,4 +31,8 @@ I feel my critique partners should be able to give me feedback on the ease-of-us
 
 **How much time did you spend on the project this week? If you're working in a
 team, how did you share the labor?**
-I've spent 3-4 hours. 
+
+* ~1 hour brainstorming ideas for syntax
+* ~2 hours in class working on critiques + looking at p5.js 
+* ~1 hour reading through examples and implementing a simple animation in p5.js
+* ~2 hours writing/thinking for Github tasks: Design+Implementation and Notebook
