@@ -2,14 +2,6 @@
 
 ## Last week's critique
 
-**TODO:** Fill in this part with a summary and reflection on the critque you
-received for last week's work. Answer questions such as:  How, specifically, did
-the feedback help improve the project? Did the feedback point out or offer
-something you hadn't considered? Did it help you make a design decision? Was it 
-helpful in addressing the most pressing issues in your project? How will you
-incorporate the feedback into your work? Will you change something about the 
-design, implementation, or evaluation as a result?
-
 I agree with Woky's observation that the use of the "Beat" and "." of the write-then-play method is not immediately obvious, and her overall opinion of the write-in-real-then-play method as being more intuitive. My first instinct was to design the recording aspect in real-time, but I included this other option just to explore all possible forms of syntax and see whether real-time was truly superior. She raised a good question - whether a chart will display all the possible color schemes that a user can choose with numbers. This reflects a broader question of whether users will be able to see the sounds/animations corresponding to each key in some sort of display, as well as the current color and sound kit. It seems like all of these things would be interesting to have, but for the sake of limited time it would be a stretch goal. As well, the former seems to reduce the mystery and sense of discovery users experience with the original Patatap language. For now, it would be easy enough for the user to press keys and immediately see the color/animation/sound (through trial and error like the original Patatap). 
 
 
@@ -31,8 +23,14 @@ After speaking with Prof. Ben last week, I was able to clarify the distinction b
 you need to make, what implementation issue are you trying to solve, or how
 are you evaluating your design and implementation?**
 
+I'm behind and it seems that it would be quite difficult to extend Patatap because of the sheer amount of unfamiliar code I would have to read through and understand (doesn't help that there aren't many helpful comments) before adding my own. I'd have to give it a earnest try and decide whether it is feasible, and if not, then design and create a simplified version of Patatap and add the features that I want. 
+
 **What questions do you have for your critique partners? How can they best help
 you?**
 
+There isn't much work at the moment to critique, but I imagine next week I would have a lot more substance to be evaluated. 
+
 **How much time did you spend on the project this week? If you're working in a
 team, how did you share the labor?**
+
+I worked about 3 hours this week. 
